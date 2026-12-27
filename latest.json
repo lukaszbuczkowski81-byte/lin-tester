@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.0",
-  "notes": "Pełny odczyt na żywo także w trybie Sam regulator (dane diagnostyczne regulatora). Spójna nawigacja: stały, wyraźny przycisk Wróć pod nagłówkiem i powrót na tę samą pozycję listy. Czytelniejsze komunikaty. Zawiera firmware 1.9 do aktualizacji przez Bluetooth.",
-  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v2.0/Tester-LIN-2.0.apk"
+  "versionCode": 23,
+  "versionName": "2.1",
+  "notes": "Przycisk Wróć w kolorze czerwonym. Test alternatora na stole: nowa opcja Nie czekaj na obroty (test rusza mimo braku odczytu obrotów — operator pilnuje, aby alternator się kręcił). Zawiera firmware 1.9 do aktualizacji przez Bluetooth.",
+  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v2.1/Tester-LIN-2.1.apk"
 }
