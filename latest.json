@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.6",
-  "notes": "Nowy, profesjonalny wygląd: motyw jasny/ciemny/auto, nowe logo i ikona, sekcja Ustawienia (aktualizacja widoczna tylko gdy jest nowsza). Zawiera firmware 1.8 do OTA (poprawka BLE).",
-  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.6/Tester-LIN-1.6.apk"
+  "versionCode": 19,
+  "versionName": "1.7",
+  "notes": "Nowy układ: zakładki Alternator / Eksperymentalne / Ustawienia. W Alternatorze najpierw wybierasz tryb (W samochodzie, Alternator na stole, Sam regulator), opcje pojawiają się po wyborze. Glossy kafle z ikonami, tło z komponentami PCB, powiększanie czcionki, OTA i aktualizacje w Ustawieniach, czytelniejsze łączenie z testerem. Zawiera firmware 1.8 do OTA.",
+  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.7/Tester-LIN-1.7.apk"
 }
