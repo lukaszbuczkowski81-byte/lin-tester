@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.9",
-  "notes": "Eksperymentalne z podziałem na kategorie (rodzaj urządzenia → lista modułów/aut → opcje). Nowe moduły: panel radia Ford Focus Mk3 oraz panele klimy Alfa Romeo Giulia i Opel Insignia A/facelift. Zawiera firmware 1.8 do OTA.",
-  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.9/Tester-LIN-1.9.apk"
+  "versionCode": 22,
+  "versionName": "2.0",
+  "notes": "Pełny odczyt na żywo także w trybie Sam regulator (dane diagnostyczne regulatora). Spójna nawigacja: stały, wyraźny przycisk Wróć pod nagłówkiem i powrót na tę samą pozycję listy. Czytelniejsze komunikaty. Zawiera firmware 1.9 do aktualizacji przez Bluetooth.",
+  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v2.0/Tester-LIN-2.0.apk"
 }
