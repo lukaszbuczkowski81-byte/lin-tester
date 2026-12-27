@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.7",
-  "notes": "Nowy układ: zakładki Alternator / Eksperymentalne / Ustawienia. W Alternatorze najpierw wybierasz tryb (W samochodzie, Alternator na stole, Sam regulator), opcje pojawiają się po wyborze. Glossy kafle z ikonami, tło z komponentami PCB, powiększanie czcionki, OTA i aktualizacje w Ustawieniach, czytelniejsze łączenie z testerem. Zawiera firmware 1.8 do OTA.",
-  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.7/Tester-LIN-1.7.apk"
+  "versionCode": 20,
+  "versionName": "1.8",
+  "notes": "Poprawki: po zmianie motywu lub rozmiaru czcionki aplikacja zostaje w Ustawieniach (nie wraca do pierwszej zakładki). Usunięto mylący tekst o terminacji w podglądzie magistrali. Sprawdzanie aktualizacji omija cache (natychmiastowe). Zawiera firmware 1.8 do OTA.",
+  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.8/Tester-LIN-1.8.apk"
 }
