@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.2",
-  "notes": "Tryb demo (bez testera) w Ustawieniach: scenariusz regulator sprawny lub uszkodzony — do pokazania aplikacji. Nowe motywy kolorowe na szarym tle (pomarańczowy, czerwony, niebieski); w motywie czerwonym przycisk Wróć jest niebieski. Czytelniejsze etykiety testu na stole (napięcie za wysokie / za niskie). Stabilniejsze połączenie Bluetooth: automatyczne ponawianie połączenia i odczytu licencji. Zawiera firmware 1.9 do aktualizacji przez Bluetooth.",
-  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v2.2/Tester-LIN-2.2.apk"
+  "versionCode": 25,
+  "versionName": "2.3",
+  "notes": "Tryb demo pokazuje teraz całą aplikację (Alternator i Eksperymentalne: moduły, skan Nieznany moduł, pojedyncze zapytanie) — scenariusz regulator sprawny lub uszkodzony. Karta Tryb demo jest teraz pierwsza w Ustawieniach. Zawiera firmware 1.9 do aktualizacji przez Bluetooth.",
+  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v2.3/Tester-LIN-2.3.apk"
 }
