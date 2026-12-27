@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.3",
-  "notes": "Samo-aktualizacja aplikacji: karta „Aktualizacja aplikacji\" z przyciskiem „Sprawdź aktualizacje\" oraz automatyczne sprawdzanie przy starcie.",
-  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.3/Tester-LIN-1.3.apk"
+  "versionCode": 16,
+  "versionName": "1.4",
+  "notes": "Katalog regulatorów rozszerzony do 230 pozycji (224 z ID). Plus samo-aktualizacja aplikacji z 1.3.",
+  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.4/Tester-LIN-1.4.apk"
 }
