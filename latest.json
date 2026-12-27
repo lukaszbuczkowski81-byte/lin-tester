@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.5",
-  "notes": "Firmware 1.8 do OTA: poprawka BLE (długie odpowiedzi jak WHOAMI nie gubią pakietów) — naprawia fałszywe 'egzemplarz bez licencji'. Aktualizuj aplikację, potem wgraj firmware przyciskiem.",
-  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.5/Tester-LIN-1.5.apk"
+  "versionCode": 18,
+  "versionName": "1.6",
+  "notes": "Nowy, profesjonalny wygląd: motyw jasny/ciemny/auto, nowe logo i ikona, sekcja Ustawienia (aktualizacja widoczna tylko gdy jest nowsza). Zawiera firmware 1.8 do OTA (poprawka BLE).",
+  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.6/Tester-LIN-1.6.apk"
 }
