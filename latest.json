@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.8",
-  "notes": "Poprawki: po zmianie motywu lub rozmiaru czcionki aplikacja zostaje w Ustawieniach (nie wraca do pierwszej zakładki). Usunięto mylący tekst o terminacji w podglądzie magistrali. Sprawdzanie aktualizacji omija cache (natychmiastowe). Zawiera firmware 1.8 do OTA.",
-  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.8/Tester-LIN-1.8.apk"
+  "versionCode": 21,
+  "versionName": "1.9",
+  "notes": "Eksperymentalne z podziałem na kategorie (rodzaj urządzenia → lista modułów/aut → opcje). Nowe moduły: panel radia Ford Focus Mk3 oraz panele klimy Alfa Romeo Giulia i Opel Insignia A/facelift. Zawiera firmware 1.8 do OTA.",
+  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.9/Tester-LIN-1.9.apk"
 }
