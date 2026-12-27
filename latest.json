@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.4",
-  "notes": "Katalog regulatorów rozszerzony do 230 pozycji (224 z ID). Plus samo-aktualizacja aplikacji z 1.3.",
-  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.4/Tester-LIN-1.4.apk"
+  "versionCode": 17,
+  "versionName": "1.5",
+  "notes": "Firmware 1.8 do OTA: poprawka BLE (długie odpowiedzi jak WHOAMI nie gubią pakietów) — naprawia fałszywe 'egzemplarz bez licencji'. Aktualizuj aplikację, potem wgraj firmware przyciskiem.",
+  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v1.5/Tester-LIN-1.5.apk"
 }
