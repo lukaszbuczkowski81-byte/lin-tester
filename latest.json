@@ -1,6 +1,6 @@
 {
   "versionCode": 25,
   "versionName": "2.3",
-  "notes": "Tryb demo pokazuje teraz całą aplikację (Alternator i Eksperymentalne: moduły, skan Nieznany moduł, pojedyncze zapytanie) — scenariusz regulator sprawny lub uszkodzony. Karta Tryb demo jest teraz pierwsza w Ustawieniach. Zawiera firmware 1.9 do aktualizacji przez Bluetooth.",
+  "notes": "Tryb demo pokazuje teraz całą aplikację (Alternator i Eksperymentalne: moduły, skan, pojedyncze zapytanie) i jest na pierwszym miejscu w Ustawieniach. Oznaczenie firmware jako FW. Przycisk aktualizacji firmware pojawia się tylko, gdy dostępna jest nowsza wersja; wymuszone wgranie przeniesione do sekcji Zaawansowane. Zawiera firmware 1.9 do aktualizacji przez Bluetooth.",
   "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v2.3/Tester-LIN-2.3.apk"
 }
