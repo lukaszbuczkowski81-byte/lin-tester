@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.4",
-  "notes": "Tryb demo obejmuje teraz także tryb „W samochodzie” — symulowana magistrala pokazuje żądanie sterownika i odpowiedź regulatora oraz prawdziwy werdykt (sprawny lub uszkodzony). W zakładce Alternator zmieniono kolejność trybów: Sam regulator, Alternator na stole, W samochodzie. Zawiera firmware 1.9 do aktualizacji przez Bluetooth.",
-  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v2.4/Tester-LIN-2.4.apk"
+  "versionCode": 27,
+  "versionName": "2.5",
+  "notes": "Nowa zakładka „Diagnostyka”: sprawdzenie, czy sieć LIN żyje, skaner adresów, stymulacja, zapis sesji i logu oraz „Moje urządzenia”. Wymaga firmware 2.0, który jest w zestawie (OTA w Ustawieniach). Nowe funkcje sprawdzono dotąd w trybie demo, testy na sprzęcie w toku.",
+  "apkUrl": "https://github.com/lukaszbuczkowski81-byte/lin-tester/releases/download/v2.5/Tester-LIN-2.5.apk"
 }
